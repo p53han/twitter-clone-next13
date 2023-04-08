@@ -7,9 +7,8 @@ export async function POST(request: Request) {
 
     try {
         await prisma.user.create({ data: userData });
+        return NextResponse.json({ success: true });
     } catch (error: unknown) {
         return NextResponse.json({ success: false, error });
     }
-
-    return NextResponse.json({ success: true });
 }
