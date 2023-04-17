@@ -9,7 +9,11 @@ export async function GET(request: Request, { params }: any) {
                 id: params.tweetId,
             },
             include: {
-                likedBy: true,
+                likedBy: {
+                    select: {
+                        id: true,
+                    },
+                },
             },
         });
         return NextResponse.json({ success: true, tweet });
