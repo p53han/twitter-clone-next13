@@ -34,7 +34,7 @@ export async function POST(request: Request) {
             username: user.username,
             name: user.name,
             description: user.description,
-            age: user.age,
+            location: user.location,
             createdAt: user.createdAt,
             photoUrl: user.photoUrl,
             headerUrl: user.headerUrl,
