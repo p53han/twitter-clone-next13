@@ -83,12 +83,6 @@ Created with **Next.js 13+**, **Supabase** and **PostgreSQL**. Deployed on [**Ve
 ![ss](./public/screenshots/ss3.png)
 ![ss](./public/screenshots/ss4.png)
 
-## Contact
-
-⮕ [LinkedIn](https://www.linkedin.com/in/fatiharapoglu/)
-
-⮕ [Portfolio](https://fatiharapoglu.dev)
-
 ## License
 
 Distributed under the [MIT](https://choosealicense.com/licenses/mit/) License.
